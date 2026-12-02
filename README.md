@@ -110,8 +110,8 @@ When this analytical payload is sent, CoCreate registers it, processes the neste
       "estimated_delivery": "2026-07-20T12:00:00.000Z"
     }
   },
-  "organization_id": "org_enterprise_99x",
-  "user_id": "usr_sales_runner_402",
+  "organizationId": "org_enterprise_99x",
+  "userId": "usr_sales_runner_402",
   "timeStamp": "2026-07-18T18:40:43.000Z"
 }
 
@@ -138,7 +138,7 @@ Querying Redshift uses the exact same MongoDB-style filter syntax. The query bel
     "limit": 50,
     "index": 0
   },
-  "organization_id": "org_enterprise_99x"
+  "organizationId": "org_enterprise_99x"
 }
 
 ```
