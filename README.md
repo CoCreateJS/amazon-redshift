@@ -68,7 +68,7 @@ When this analytical payload is sent, CoCreate registers it, processes the neste
 
 ```json
 {
-  "method": "object.create",
+  "execute": "object.create",
   "storage": ["redshift", "mongodb", "qdrant"], // Array of storages to store in parallel!
   "database": "sales_analytics",
   "array": "order_events",
@@ -123,7 +123,7 @@ Querying Redshift uses the exact same MongoDB-style filter syntax. The query bel
 
 ```json
 {
-  "method": "object.read",
+  "execute": "object.read",
   "storage": "redshift",
   "database": "sales_analytics",
   "array": "order_events",
