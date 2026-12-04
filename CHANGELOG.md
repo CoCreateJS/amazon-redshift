@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/amazon-redshift/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([f453b59](https://github.com/CoCreateJS/amazon-redshift/commit/f453b59a71b38c0de67bc0eda0311ddbf892f597))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([e06d9c1](https://github.com/CoCreateJS/amazon-redshift/commit/e06d9c18307bd0e17f07f8046b7822c0782ec8fe))
+* update server dependencies and database behavior ([aa3f29f](https://github.com/CoCreateJS/amazon-redshift/commit/aa3f29f4ea6fdf683f2e8bbacab7fc24e4887ccd))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/amazon-redshift/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
