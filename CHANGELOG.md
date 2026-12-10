@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/amazon-redshift/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([df57ca8](https://github.com/CoCreateJS/amazon-redshift/commit/df57ca87b62fb0013fd30194e221b59be310e421))
+
 # [3.0.0](https://github.com/CoCreateJS/amazon-redshift/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
